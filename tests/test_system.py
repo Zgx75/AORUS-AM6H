@@ -2,9 +2,11 @@ import unittest
 from pathlib import Path
 from assistant import stream
 from ingest import parse, approved, PRODUCT, URL
+from tests_support import offline
 from rag import decide, retrieve, trusted, SPEC
 
 
+@offline
 class Integration(unittest.TestCase):
     def test_snapshot(self):
         self.assertEqual(len(approved()), 17)

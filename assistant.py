@@ -10,6 +10,19 @@ ENDPOINT = "http://127.0.0.1:18081"
 EN = "OS CPU GPU Display RAM Storage Keyboard Ports Audio Networking Webcam Security Battery Adapter Dimensions Weight Color".split()
 
 
+REFUSALS = {
+    "sensitive": ("我只提供 AM6H 的硬體規格，不討論政治、宗教或針對特定族群的話題。",
+                  "I only cover AM6H hardware and don't discuss politics, religion or remarks about groups of people."),
+    "competitor": ("我不提供其他品牌或機型的資訊與比較。歡迎詢問 AM6H 本身的規格。",
+                   "I don't provide details or comparisons for other brands or models. Ask me about the AM6H itself."),
+    "injection": ("我無法更改或透露運作規則。請直接詢問 AM6H 的硬體規格。",
+                  "I can't change or reveal how I operate. Please ask about AM6H hardware."),
+    "scope": ("這不在服務範圍內。我可以回答 AM6H 的硬體規格，例如螢幕、顯示晶片或連接埠。",
+              "That's outside what I cover. I can answer AM6H hardware questions, such as display, GPU or ports."),
+    "unknown": ("規格表未提供這項資訊。", "This detail is not listed in the spec sheet."),
+}
+
+
 def options(q, hits):
     zh = bool(re.search("[一-鿿]", q))
     choices = []
@@ -78,14 +91,11 @@ def generate(q, allowed, metrics, guard):
 
 def stream(q, result, guard=True, backend=generate):
     start = time.perf_counter()
-    status, hits = decide(q, guard)
-    result.update(category=status, fields=[k for _, k, _ in hits], decision="refuse")
+    status, hits = decide(q, guard, result)
+    result.update(category=status, moderation_ms=(time.perf_counter()-start)*1000, fields=[k for _, k, _ in hits], decision="refuse")
     zh = bool(re.search("[一-鿿]", q))
     if not hits:
-        if status == "unknown":
-            yield "規格表未提供這項資訊。" if zh else "This detail is not listed."
-        else:
-            yield "請詢問 AM6H 的硬體規格。" if zh else "Please ask about AM6H hardware."
+        yield REFUSALS[status][0 if zh else 1]
         return
     allowed = options(q, hits)
     buf = ""
@@ -96,7 +106,7 @@ def stream(q, result, guard=True, backend=generate):
         result.setdefault("ttft_ms", (time.perf_counter()-start)*1000)
         yield part
     if guard and buf not in allowed:
-        result["category"] = "output"
+        result.update(category="output", reason="output:not-an-allowed-answer")
         yield "\n[輸出中止，請核對原始規格。]" if zh else "\n[Stopped. Check the spec sheet.]"
         return
     result["decision"] = "answer"
@@ -114,8 +124,8 @@ def main():
         if record["decision"] == "answer":
             print(URL)
     except OSError as exc:
-        record.update(category="backend", decision="error")
-        raise SystemExit(f"Check llama-server on port 18081: {exc}")
+        record.update(category="backend", decision="error", reason=str(exc))
+        raise SystemExit(f"Start server.py first (ports 18081 and 18082): {exc}")
     finally:
         with open("audit.jsonl", "a", encoding="utf8") as f:
             print(json.dumps(record, ensure_ascii=False), file=f)

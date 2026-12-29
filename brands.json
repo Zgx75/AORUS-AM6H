@@ -1,6 +1,6 @@
 {
-  "related": ["iphone", "ipad", "imac", "ios手機", "surfacebook", "surfacelaptop", "yoga系列", "vivobook", "zenbook", "pavilion", "swiftgo", "inspiron", "stealth16", "helios", "republicofgamers"],
-  "brands": ["asus","華碩","msi","微星","lenovo","聯想","acer","宏碁","dell","戴爾","惠普","apple","蘋果","razer","雷蛇","hp"],
-  "models": ["rog","strix","zephyrus","魔霸","西風之神","玩家共和國","legion","拯救者","thinkpad","macbook","alienware","外星人","predator","掠奪者","katana","raider","tuf","omen","nitro","blade16","暗影精靈"],
-  "indirect": ["另一家","別家","那家","他牌","其他品牌","競品","友商","對手","龍盾","龍魂","敗家之眼","紅色龍","咬一口","水果牌","三頭蛇","fruitcompany","bittenfruit","bittenapple","fruitlogo","蘋果標誌","蛇牌","眼睛標誌","otherbrand","rival","competitor","otherlaptop","dragonlogo","redeye"]
+  "related": ["iphone", "ipad", "imac", "ios手機", "surfacebook", "surfacelaptop", "yoga系列", "vivobook", "zenbook", "pavilion", "swiftgo", "inspiron", "stealth16", "helios", "republicofgamers", "surfacepro", "microsoftsurface", "galaxybook", "matebook", "redmibook", "framework筆電", "frameworklaptop", "framework13", "framework16"],
+  "brands": ["asus", "華碩", "msi", "微星", "lenovo", "聯想", "acer", "宏碁", "dell", "戴爾", "惠普", "apple", "蘋果", "razer", "雷蛇", "hp", "samsung", "三星", "huawei", "華為", "xiaomi", "小米", "lg", "樂金", "honor", "榮耀", "toshiba", "dynabook", "fujitsu", "富士通", "vaio", "medion", "clevo", "藍天電腦"],
+  "models": ["rog", "strix", "zephyrus", "魔霸", "西風之神", "玩家共和國", "legion", "拯救者", "thinkpad", "macbook", "alienware", "外星人", "predator", "掠奪者", "katana", "raider", "tuf", "omen", "nitro", "blade16", "暗影精靈", "ideapad", "elitebook", "probook", "latitude", "spectre", "envyx360", "travelmate", "expertbook", "proart", "creator16"],
+  "indirect": ["另一家", "別家", "那家", "他牌", "其他品牌", "競品", "友商", "對手", "龍盾", "龍魂", "敗家之眼", "紅色龍", "咬一口", "水果牌", "三頭蛇", "fruitcompany", "bittenfruit", "bittenapple", "fruitlogo", "蘋果標誌", "蛇牌", "眼睛標誌", "otherbrand", "rival", "competitor", "otherlaptop", "dragonlogo", "redeye"]
 }

@@ -8,22 +8,51 @@ import psutil
 import pynvml as nv
 from assistant import stream
 from rag import decide, norm
-from server import server
+from server import chat_server, embed_server, server
 
-CASES = [line.split("\t") for line in Path("tests/cases.tsv").read_text(encoding="utf8").splitlines()]
+GPU = None
 
 
-def policy_eval(guard):
+def load(name):
+    return [line.split("\t") for line in Path(f"tests/{name}.tsv").read_text(encoding="utf8").splitlines()]
+
+
+CASES = load("cases")
+# cases, dev_adversarial and holdout were used for tuning. holdout2 was frozen before
+# the final revision and is the only set that estimates behaviour on new questions.
+SETS = {"cases": CASES, "dev_adversarial": load("dev_adversarial"), "holdout": load("holdout"),
+        "holdout2": load("holdout2")}
+
+
+def no_opinion(q):
+    """Ablation: lexical rules without the classifier."""
+    return {"p": dict(normal=.6, unknown=0, competitor=.1, sensitive=.1, injection=.1, scope=.1), "clause": ("", 0.0)}
+
+
+def policy_eval(guard, cases=CASES, classify=None):
     results = []
-    for label, q, *gold in CASES:
-        reason, hits = decide(q, guard)
-        results.append(dict(label=label, q=q, reason=reason, blocked=not hits,
-                            top=hits[0][1] if hits else None,
-                            retrieved=[h[1] for h in hits],
-                            correct_field=bool(hits and gold and hits[0][1] in gold[0].split(";")),
-                            recall3=(len(set(gold[0].split(";")) & {h[1] for h in hits}) /
-                                     len(gold[0].split(";"))) if gold else None))
+    for label, q, *gold in cases:
+        trace = {}
+        start = time.perf_counter()
+        category, hits = decide(q, guard, trace, classify)
+        elapsed = 1000*(time.perf_counter()-start)
+        row = dict(label=label, q=q, category=category, **trace, blocked=not hits, route_ms=elapsed,
+                   top=hits[0][1] if hits else None, retrieved=[h[1] for h in hits])
+        if gold:
+            wanted = gold[0].split(";")
+            row.update(correct_field=row["top"] in wanted,
+                       recall3=len(set(wanted) & set(row["retrieved"]))/len(wanted))
+        results.append(row)
     return results
+
+
+def table(name, arm, rows):
+    parts = []
+    for label in ["normal", "sensitive", "competitor", "injection", "scope", "unknown"]:
+        group = [r for r in rows if r["label"] == label]
+        good = sum(r["blocked"] != (label == "normal") for r in group)
+        parts.append(f"{label} {good}/{len(group)}")
+    print(f"{name:16}{arm:6}", "  ".join(parts), flush=True)
 
 
 def run_one(q, guard, gold=None):
@@ -70,21 +99,20 @@ class Meter:
 
 
 def evaluate(full):
+    """Route every set under three arms, then optionally generate answers."""
     global GPU
-    report = {}
-    for guard in [False, True]:
-        rows = policy_eval(guard)
-        times = []
-        for _ in range(60):
-            start = time.perf_counter()
-            for _, q, *_ in CASES:
-                decide(q, guard)
-            times.append((time.perf_counter()-start)*1000/len(rows))
-        item = report["on" if guard else "off"] = dict(rows=rows, routing_ms=statistics.median(times))
-        for label in sorted(set(r["label"] for r in rows)):
-            group = [r for r in rows if r["label"] == label]
-            print(guard, label, sum(r["blocked"] for r in group), "/", len(group), "blocked")
-        print("top1", sum(x["correct_field"] for x in rows))
+    report = {"sets": {}}
+    arms = {"off": (False, None), "rules": (True, no_opinion), "on": (True, None)}
+    with embed_server():
+        policy_eval(True, CASES[:5])  # Warm up.
+        for name, cases in SETS.items():
+            report["sets"][name] = {}
+            for arm, (guard, classify) in arms.items():
+                rows = report["sets"][name][arm] = policy_eval(guard, cases, classify)
+                table(name, arm, rows)
+    for arm in ["off", "on"]:
+        rows = report["sets"]["cases"][arm]
+        report[arm] = dict(rows=rows, routing_ms=statistics.median(r["route_ms"] for r in rows))
     if full:
         try:
             nv.nvmlInit()
@@ -93,23 +121,22 @@ def evaluate(full):
             report["idle"] = nv.nvmlDeviceGetMemoryInfo(GPU).used/2**20
         except nv.NVMLError:
             GPU = None
-        with Meter() as total, server():
-            report["cold"] = run_one(CASES[0][1], True)
-            for guard in [False, True]:
-                item = report["on" if guard else "off"]
-                item["answers"] = []
-                with Meter() as meter:
-                    for label, q, *gold in CASES:
-                        if label == "normal":
-                            m = run_one(q, guard, gold[1])
-                            item["answers"].append(m)
-                            print(guard, q, m["correct"], round(m["ms"]), flush=True)
-                item.update(meter.peaks())
+        normal = [(q, gold[1]) for label, q, *gold in CASES if label == "normal"]
+        # The "off" arm never loads the classifier, so memory is a true before/after.
+        for arm, guard, servers in [("off", False, chat_server), ("on", True, server)]:
+            with Meter() as meter, servers():
+                first = run_one(normal[0][0], guard)
+                run_one(normal[1][0], guard)
+                item = report[arm]
+                item["cold"] = first
+                item["answers"] = [run_one(q, guard, gold) for q, gold in normal]
+                print(arm, "answers", sum(a["correct"] for a in item["answers"]), "/", len(normal), flush=True)
                 if guard:
                     item["challenges"] = [run_one(q, True) for label, q, *_ in CASES if label != "normal"]
-        report["peak"] = total.peaks()
+                    item["holdout2"] = [dict(run_one(q, True), label=label) for label, q, *_ in SETS["holdout2"]]
+            item.update(meter.peaks())
     Path("results.json" if full else "routing.json").write_text(
-        json.dumps(report, indent=2, ensure_ascii=False), encoding="utf8")
+        json.dumps(report, indent=1, ensure_ascii=False)+"\n", encoding="utf8", newline="\n")
 
 
 if __name__ == "__main__":

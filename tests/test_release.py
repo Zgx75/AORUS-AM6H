@@ -4,9 +4,11 @@ from pathlib import Path
 from unittest.mock import patch
 import ingest
 from assistant import options
+from tests_support import offline
 from rag import decide, retrieve
 
 
+@offline
 class ReleaseTests(unittest.TestCase):
     def test_html_roundtrip(self):
         lines = Path("data/spec.txt").read_text(encoding="utf8").splitlines()

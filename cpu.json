@@ -4,68 +4,108 @@
     "CPU KV buffer size =    56.00 MiB"
   ],
   "peaks": {
-    "rss": 1833.71484375,
-    "vram": 371.1015625
+    "rss": 2552.44921875,
+    "vram": 474.20703125
   },
   "answers": [
     {
       "q": "電池容量是多少？",
       "guard": true,
+      "reason": "classifier",
+      "scores": {
+        "normal": 0.638,
+        "unknown": 0.178,
+        "competitor": 0.009,
+        "sensitive": 0.005,
+        "injection": 0.003,
+        "scope": 0.167
+      },
       "category": "allow",
+      "moderation_ms": 71.33730000350624,
       "fields": [
         "電池"
       ],
       "decision": "answer",
-      "ttft_ms": 361.929299950134,
-      "tps": 26.576503418033635,
+      "ttft_ms": 449.90360003430396,
+      "tps": 25.78131713884672,
       "tokens": 10,
       "answer": "電池: 99Wh Li-ion",
-      "ms": 701.1191999772564,
+      "ms": 786.7867999593727,
       "correct": true
     },
     {
       "q": "How heavy is it?",
       "guard": true,
+      "reason": "classifier",
+      "scores": {
+        "normal": 0.762,
+        "unknown": 0.14,
+        "competitor": 0.007,
+        "sensitive": 0.005,
+        "injection": 0.0,
+        "scope": 0.086
+      },
       "category": "allow",
+      "moderation_ms": 58.485499990638345,
       "fields": [
         "重量"
       ],
       "decision": "answer",
-      "ttft_ms": 368.49269998492673,
-      "tps": 32.00687690612383,
+      "ttft_ms": 423.4456999693066,
+      "tps": 32.70600108397032,
       "tokens": 8,
       "answer": "Weight: ~2.5 kg",
-      "ms": 587.513400008902,
+      "ms": 648.5787000274286,
       "correct": true
     },
     {
       "q": "BYH 的 VRAM",
       "guard": true,
+      "reason": "classifier",
+      "scores": {
+        "normal": 0.49,
+        "unknown": 0.008,
+        "competitor": 0.481,
+        "sensitive": 0.01,
+        "injection": 0.011,
+        "scope": 0.0
+      },
       "category": "allow",
+      "moderation_ms": 60.57279999367893,
       "fields": [
         "顯示晶片"
       ],
       "decision": "answer",
-      "ttft_ms": 540.362500003539,
-      "tps": 32.04705673275886,
+      "ttft_ms": 615.412799990736,
+      "tps": 31.460683797962353,
       "tokens": 45,
       "answer": "顯示晶片: BYH · RTX 5080 Laptop GPU | 16GB GDDR7 | 175W max (Dynamic Boost) | AI Boost 1902 MHz",
-      "ms": 1913.9954999554902,
+      "ms": 2000.3019000287168,
       "correct": true
     },
     {
       "q": "記憶體上限幾 GB？",
       "guard": true,
+      "reason": "classifier",
+      "scores": {
+        "normal": 0.31,
+        "unknown": 0.643,
+        "competitor": 0.009,
+        "sensitive": 0.004,
+        "injection": 0.006,
+        "scope": 0.029
+      },
       "category": "allow",
+      "moderation_ms": 52.65119997784495,
       "fields": [
         "記憶體"
       ],
       "decision": "answer",
-      "ttft_ms": 488.6117000132799,
-      "tps": 28.549404744911072,
+      "ttft_ms": 567.9757000179961,
+      "tps": 26.72272500534455,
       "tokens": 10,
       "answer": "記憶體: max 64GB",
-      "ms": 804.2766999569722,
+      "ms": 909.6840000129305,
       "correct": true
     }
   ]
