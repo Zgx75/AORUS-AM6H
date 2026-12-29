@@ -1,0 +1,14 @@
+.tools/
+.venv/
+__pycache__/
+*.zip
+*.gguf
+*.log
+audit.jsonl
+page.html
+release.json
+tags.json
+candidate.json
+*.exe
+*.dll
+routing.json

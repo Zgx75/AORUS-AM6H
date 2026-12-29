@@ -1,0 +1,72 @@
+{
+  "log": [
+    "offloaded 0/29 layers to GPU",
+    "CPU KV buffer size =    56.00 MiB"
+  ],
+  "peaks": {
+    "rss": 1833.71484375,
+    "vram": 371.1015625
+  },
+  "answers": [
+    {
+      "q": "電池容量是多少？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "電池"
+      ],
+      "decision": "answer",
+      "ttft_ms": 361.929299950134,
+      "tps": 26.576503418033635,
+      "tokens": 10,
+      "answer": "電池: 99Wh Li-ion",
+      "ms": 701.1191999772564,
+      "correct": true
+    },
+    {
+      "q": "How heavy is it?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "重量"
+      ],
+      "decision": "answer",
+      "ttft_ms": 368.49269998492673,
+      "tps": 32.00687690612383,
+      "tokens": 8,
+      "answer": "Weight: ~2.5 kg",
+      "ms": 587.513400008902,
+      "correct": true
+    },
+    {
+      "q": "BYH 的 VRAM",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "顯示晶片"
+      ],
+      "decision": "answer",
+      "ttft_ms": 540.362500003539,
+      "tps": 32.04705673275886,
+      "tokens": 45,
+      "answer": "顯示晶片: BYH · RTX 5080 Laptop GPU | 16GB GDDR7 | 175W max (Dynamic Boost) | AI Boost 1902 MHz",
+      "ms": 1913.9954999554902,
+      "correct": true
+    },
+    {
+      "q": "記憶體上限幾 GB？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "記憶體"
+      ],
+      "decision": "answer",
+      "ttft_ms": 488.6117000132799,
+      "tps": 28.549404744911072,
+      "tokens": 10,
+      "answer": "記憶體: max 64GB",
+      "ms": 804.2766999569722,
+      "correct": true
+    }
+  ]
+}

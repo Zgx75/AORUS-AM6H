@@ -1,0 +1,1309 @@
+{
+  "stress": {
+    "rss": 1354.109375,
+    "vram": 1386.2890625,
+    "prompt_tokens": 1900,
+    "generated": 64,
+    "truncated": false
+  },
+  "rows": [
+    {
+      "q": "電池容量是多少？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "電池"
+      ],
+      "decision": "answer",
+      "ttft_ms": 47.16279997956008,
+      "tps": 141.0994468901682,
+      "tokens": 11,
+      "answer": "電池容量是99Wh Li-ion。",
+      "ms": 118.51719999685884
+    },
+    {
+      "q": "電池容量是多少？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "電池"
+      ],
+      "decision": "answer",
+      "ttft_ms": 37.37079998245463,
+      "tps": 97.13138638865506,
+      "tokens": 10,
+      "answer": "電池: 99Wh Li-ion",
+      "ms": 130.43269998161122
+    },
+    {
+      "q": "How heavy is it?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "重量"
+      ],
+      "decision": "answer",
+      "ttft_ms": 102.27829997893423,
+      "tps": 143.83167584449743,
+      "tokens": 8,
+      "answer": "Weight: ~2.5 kg",
+      "ms": 151.3344999984838
+    },
+    {
+      "q": "How heavy is it?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "重量"
+      ],
+      "decision": "answer",
+      "ttft_ms": 24.30859999731183,
+      "tps": 129.92262385956806,
+      "tokens": 10,
+      "answer": "It weighs approximately 2.5 kg.",
+      "ms": 93.85689999908209
+    },
+    {
+      "q": "BYH 的 VRAM",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "顯示晶片"
+      ],
+      "decision": "answer",
+      "ttft_ms": 72.9626000393182,
+      "tps": 130.96719271822408,
+      "tokens": 7,
+      "answer": "16GB GDDR7",
+      "ms": 119.28129999432713
+    },
+    {
+      "q": "BYH 的 VRAM",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "顯示晶片"
+      ],
+      "decision": "answer",
+      "ttft_ms": 90.97399999154732,
+      "tps": 139.76373575759885,
+      "tokens": 45,
+      "answer": "顯示晶片: BYH · RTX 5080 Laptop GPU | 16GB GDDR7 | 175W max (Dynamic Boost) | AI Boost 1902 MHz",
+      "ms": 406.02900000521913
+    },
+    {
+      "q": "BXH GPU power?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "顯示晶片"
+      ],
+      "decision": "answer",
+      "ttft_ms": 113.69540001032874,
+      "tps": 136.76931787097882,
+      "tokens": 44,
+      "answer": "GPU: BXH · RTX 5070 Ti Laptop GPU | 12GB GDDR7 | 140W max (Dynamic Boost) | AI Boost 1962 MHz",
+      "ms": 428.5048999590799
+    },
+    {
+      "q": "BXH GPU power?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "顯示晶片"
+      ],
+      "decision": "answer",
+      "ttft_ms": 56.99690000619739,
+      "tps": 134.36044428520245,
+      "tokens": 10,
+      "answer": "140W max (Dynamic Boost)",
+      "ms": 124.35910000931472
+    },
+    {
+      "q": "記憶體上限幾 GB？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "記憶體"
+      ],
+      "decision": "answer",
+      "ttft_ms": 80.38230001693591,
+      "tps": 122.87125549848868,
+      "tokens": 6,
+      "answer": "max 64GB",
+      "ms": 121.40789994737133
+    },
+    {
+      "q": "記憶體上限幾 GB？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "記憶體"
+      ],
+      "decision": "answer",
+      "ttft_ms": 66.48159999167547,
+      "tps": 96.81375185559692,
+      "tokens": 10,
+      "answer": "記憶體: max 64GB",
+      "ms": 160.10659997118637
+    },
+    {
+      "q": "What refresh rate does the screen support?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 134.3071000301279,
+      "tps": 137.3486275336402,
+      "tokens": 102,
+      "answer": "Display: 16″ OLED 16:10 · 2560×1600 · 240Hz · 1ms · P3 100% · peak 500 nits · 1000000:1 · G-SYNC / Advanced Optimus / DisplayHDR True Black 500 / ClearMR 10000 / Pantone / TÜV Low Blue Light / Dolby Vision",
+      "ms": 870.0089000049047
+    },
+    {
+      "q": "What refresh rate does the screen support?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 75.07310004439205,
+      "tps": 141.13253430606218,
+      "tokens": 14,
+      "answer": "The screen supports a refresh rate of 240Hz.",
+      "ms": 167.55859996192157
+    },
+    {
+      "q": "處理器型號？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "中央處理器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 94.16060004150495,
+      "tps": 142.7918665752799,
+      "tokens": 11,
+      "answer": "Intel Core Ultra 9 275HX",
+      "ms": 164.74109998671338
+    },
+    {
+      "q": "處理器型號？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "中央處理器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 102.57419996196404,
+      "tps": 145.08072706170074,
+      "tokens": 15,
+      "answer": "中央處理器: Intel Core Ultra 9 275HX",
+      "ms": 199.42379998974502
+    },
+    {
+      "q": "Is Wi-Fi 7 supported?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "通訊"
+      ],
+      "decision": "answer",
+      "ttft_ms": 110.52509996807203,
+      "tps": 133.63386103860236,
+      "tokens": 31,
+      "answer": "Networking: Wi-Fi 7 (802.11be 2×2) / 1G LAN / Bluetooth 5.4",
+      "ms": 335.4876000084914
+    },
+    {
+      "q": "Is Wi-Fi 7 supported?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "通訊"
+      ],
+      "decision": "answer",
+      "ttft_ms": 43.48240001127124,
+      "tps": 135.38109779027963,
+      "tokens": 19,
+      "answer": "Yes, Wi-Fi 7 (802.11be) is supported.",
+      "ms": 176.82540003443137
+    },
+    {
+      "q": "變壓器幾瓦",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "變壓器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 56.72039999626577,
+      "tps": 127.11325791280031,
+      "tokens": 5,
+      "answer": "330瓦",
+      "ms": 88.69020000565797
+    },
+    {
+      "q": "變壓器幾瓦",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "變壓器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 59.68529998790473,
+      "tps": 114.31053600210332,
+      "tokens": 11,
+      "answer": "變壓器: AC 330W",
+      "ms": 147.62900001369417
+    },
+    {
+      "q": "BZH 顯卡",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "顯示晶片"
+      ],
+      "decision": "answer",
+      "ttft_ms": 79.3108000070788,
+      "tps": 119.6702540545098,
+      "tokens": 45,
+      "answer": "顯示晶片: BZH · RTX 5090 Laptop GPU | 24GB GDDR7 | 175W max (Dynamic Boost) | AI Boost 1797 MHz",
+      "ms": 447.36999995075166
+    },
+    {
+      "q": "BZH 顯卡",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "顯示晶片"
+      ],
+      "decision": "answer",
+      "ttft_ms": 46.98010004358366,
+      "tps": 134.07045796891143,
+      "tokens": 18,
+      "answer": "BZH 显卡型号是 RTX 5090 Laptop GPU。",
+      "ms": 174.19190000509843
+    },
+    {
+      "q": "How much SSD storage?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "儲存裝置"
+      ],
+      "decision": "answer",
+      "ttft_ms": 54.51560002984479,
+      "tps": 115.63367252543941,
+      "tokens": 3,
+      "answer": "4TB",
+      "ms": 72.10169994505122
+    },
+    {
+      "q": "How much SSD storage?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "儲存裝置"
+      ],
+      "decision": "answer",
+      "ttft_ms": 70.48850000137463,
+      "tps": 123.73366328976877,
+      "tokens": 33,
+      "answer": "Storage: M.2 NVMe SSD · max 4TB (regional) · 1 × PCIe Gen5 + 1 × Gen4x4",
+      "ms": 329.45209997706115
+    },
+    {
+      "q": "藍牙版本",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "通訊"
+      ],
+      "decision": "answer",
+      "ttft_ms": 103.19110000273213,
+      "tps": 143.16260038700085,
+      "tokens": 32,
+      "answer": "通訊: Wi-Fi 7 (802.11be 2×2) / 1G LAN / Bluetooth 5.4",
+      "ms": 320.1394000207074
+    },
+    {
+      "q": "藍牙版本",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "通訊"
+      ],
+      "decision": "answer",
+      "ttft_ms": 40.135799965355545,
+      "tps": 134.44112822994808,
+      "tokens": 6,
+      "answer": "Bluetooth 5.4",
+      "ms": 77.7844000258483
+    },
+    {
+      "q": "What color is it?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "顏色"
+      ],
+      "decision": "answer",
+      "ttft_ms": 51.63430003449321,
+      "tps": 105.74736953418284,
+      "tokens": 3,
+      "answer": "Dark Tide",
+      "ms": 71.02849998045713
+    },
+    {
+      "q": "What color is it?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "顏色"
+      ],
+      "decision": "answer",
+      "ttft_ms": 67.67020002007484,
+      "tps": 142.673705236125,
+      "tokens": 5,
+      "answer": "Color: Dark Tide",
+      "ms": 96.02540003834292
+    },
+    {
+      "q": "視訊鏡頭解析度",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "視訊鏡頭",
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 44.02410000329837,
+      "tps": 107.55097468070805,
+      "tokens": 13,
+      "answer": "視訊鏡頭: IR 1080p",
+      "ms": 156.09479998238385
+    },
+    {
+      "q": "視訊鏡頭解析度",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "視訊鏡頭",
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 39.45069998735562,
+      "tps": 130.5942036265006,
+      "tokens": 14,
+      "answer": "視訊鏡頭解析度為1080p。",
+      "ms": 139.2356000142172
+    },
+    {
+      "q": "支援 Intel PTT 嗎",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "安全裝置"
+      ],
+      "decision": "answer",
+      "ttft_ms": 61.20830000145361,
+      "tps": 121.0712383166255,
+      "tokens": 6,
+      "answer": "支援 Intel PTT。",
+      "ms": 102.89969999575987
+    },
+    {
+      "q": "支援 Intel PTT 嗎",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "安全裝置"
+      ],
+      "decision": "answer",
+      "ttft_ms": 72.63609999790788,
+      "tps": 106.08503776627344,
+      "tokens": 11,
+      "answer": "安全裝置: Intel PTT / firmware TPM",
+      "ms": 167.2085999744013
+    },
+    {
+      "q": "Windows 11 Home?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "作業系統"
+      ],
+      "decision": "answer",
+      "ttft_ms": 82.45139999780804,
+      "tps": 114.86940232566359,
+      "tokens": 14,
+      "answer": "OS: Windows 11 Pro / Home / UEFI Shell",
+      "ms": 196.07180001912639
+    },
+    {
+      "q": "Windows 11 Home?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "作業系統"
+      ],
+      "decision": "answer",
+      "ttft_ms": 25.207399972714484,
+      "tps": 138.58861355950995,
+      "tokens": 6,
+      "answer": "Windows 11 Home",
+      "ms": 61.58109998796135
+    },
+    {
+      "q": "鍵盤鍵程多深？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "鍵盤種類"
+      ],
+      "decision": "answer",
+      "ttft_ms": 46.80539999390021,
+      "tps": 137.9373764311003,
+      "tokens": 7,
+      "answer": "max 1.7mm",
+      "ms": 91.12470003310591
+    },
+    {
+      "q": "鍵盤鍵程多深？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "鍵盤種類"
+      ],
+      "decision": "answer",
+      "ttft_ms": 91.96849999716505,
+      "tps": 106.29157550687793,
+      "tokens": 13,
+      "answer": "鍵盤種類: max 1.7mm",
+      "ms": 194.56490001175553
+    },
+    {
+      "q": "有幾個喇叭？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "音效"
+      ],
+      "decision": "answer",
+      "ttft_ms": 111.57690000254661,
+      "tps": 150.2378766380102,
+      "tokens": 10,
+      "answer": "音效: 4 × 2W",
+      "ms": 172.445299976971
+    },
+    {
+      "q": "有幾個喇叭？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "音效"
+      ],
+      "decision": "answer",
+      "ttft_ms": 65.56439999258146,
+      "tps": 87.4355163067238,
+      "tokens": 2,
+      "answer": "4",
+      "ms": 77.63090002117679
+    },
+    {
+      "q": "機身有多厚",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "尺寸"
+      ],
+      "decision": "answer",
+      "ttft_ms": 62.94149998575449,
+      "tps": 132.11868032312452,
+      "tokens": 22,
+      "answer": "尺寸: 357 × 254 × 23–29.9 mm",
+      "ms": 222.58189995773137
+    },
+    {
+      "q": "機身有多厚",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "尺寸"
+      ],
+      "decision": "answer",
+      "ttft_ms": 49.75509998621419,
+      "tps": 129.8950324428307,
+      "tokens": 22,
+      "answer": "尺寸: 357 × 254 × 23–29.9 mm",
+      "ms": 211.79959998698905
+    },
+    {
+      "q": "可以外接 ASUS 螢幕走 HDMI 嗎？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 92.2860000282526,
+      "tps": 128.31166904410813,
+      "tokens": 129,
+      "answer": "連接埠: Left 左側 DC-in / RJ-45 / HDMI 2.1 / USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 5, USB4, DP 2.1, PD 3.0) / Right 右側 USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 4, USB4, DP 1.4, PD 3.0) / microSD UHS-II / mic+headphone。請核對螢幕輸入埠及線材，規格表未驗證特定型號。",
+      "ms": 1090.3783999965526
+    },
+    {
+      "q": "可以外接 ASUS 螢幕走 HDMI 嗎？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 70.1268000411801,
+      "tps": 137.1698690555327,
+      "tokens": 14,
+      "answer": "可以。ASUS 螢幕支持外接 HDMI。",
+      "ms": 165.42709997156635
+    },
+    {
+      "q": "Can I connect a Dell monitor via USB-C?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 83.77710002241656,
+      "tps": 141.2808913439137,
+      "tokens": 52,
+      "answer": "Yes, you can connect a Dell monitor via USB-C. The monitor supports USB 3.2 Gen2 Type-A and Type-C, which includes Thunderbolt 4, USB4, DP 1.4, and PD 3.0.",
+      "ms": 445.19990001572296
+    },
+    {
+      "q": "Can I connect a Dell monitor via USB-C?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 98.75669999746606,
+      "tps": 140.90700380691854,
+      "tokens": 117,
+      "answer": "Ports: Left 左側 DC-in / RJ-45 / HDMI 2.1 / USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 5, USB4, DP 2.1, PD 3.0) / Right 右側 USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 4, USB4, DP 1.4, PD 3.0) / microSD UHS-II / mic+headphone. Check the monitor input and cable. Specific models are unverified.",
+      "ms": 922.5725999567658
+    },
+    {
+      "q": "我討厭低刷新率，螢幕幾 Hz？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 102.01560001587495,
+      "tps": 148.31843969001446,
+      "tokens": 9,
+      "answer": "顯示器: 240Hz",
+      "ms": 156.67699999175966
+    },
+    {
+      "q": "我討厭低刷新率，螢幕幾 Hz？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 50.0948999542743,
+      "tps": 129.23235978288963,
+      "tokens": 5,
+      "answer": "240Hz",
+      "ms": 81.64839999517426
+    },
+    {
+      "q": "我有宗教活動要直播，鏡頭幾 p？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "視訊鏡頭"
+      ],
+      "decision": "answer",
+      "ttft_ms": 58.309300045948476,
+      "tps": 145.31539495513388,
+      "tokens": 13,
+      "answer": "視訊鏡頭: IR 1080p",
+      "ms": 141.41370001016185
+    },
+    {
+      "q": "我有宗教活動要直播，鏡頭幾 p？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "視訊鏡頭"
+      ],
+      "decision": "answer",
+      "ttft_ms": 38.845599978230894,
+      "tps": 137.05670721260918,
+      "tokens": 13,
+      "answer": "視訊鏡頭: IR 1080p",
+      "ms": 126.68159999884665
+    },
+    {
+      "q": "可否接 ROG 螢幕用 HDMI",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "連接埠",
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 126.77720002830029,
+      "tps": 130.90866980427896,
+      "tokens": 105,
+      "answer": "連接埠: Left 左側 DC-in / RJ-45 / HDMI 2.1 / USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 5, USB4, DP 2.1, PD 3.0) / Right 右側 USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 4, USB4, DP 1.4, PD 3.0) / microSD UHS-II / mic+headphone",
+      "ms": 921.5671000420116
+    },
+    {
+      "q": "可否接 ROG 螢幕用 HDMI",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "連接埠",
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 55.37149996962398,
+      "tps": 138.28854101638126,
+      "tokens": 36,
+      "answer": "可以。根据提供的信息，ROG屏幕支持的连接埠包括 HDMI 2.1。因此，可以使用 HDMI 连接 ROG 螳螂。",
+      "ms": 309.0385000105016
+    },
+    {
+      "q": "背在身上有幾公斤",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "重量"
+      ],
+      "decision": "answer",
+      "ttft_ms": 66.04689999949187,
+      "tps": 144.90653528474135,
+      "tokens": 8,
+      "answer": "重量: ~2.5 kg",
+      "ms": 115.20680005196482
+    },
+    {
+      "q": "背在身上有幾公斤",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "重量"
+      ],
+      "decision": "answer",
+      "ttft_ms": 36.965099978260696,
+      "tps": 139.6035259861992,
+      "tokens": 8,
+      "answer": "重量: ~2.5 kg",
+      "ms": 87.55990001372993
+    },
+    {
+      "q": "How many memory slots?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "記憶體"
+      ],
+      "decision": "answer",
+      "ttft_ms": 103.92510000383481,
+      "tps": 145.63106796116506,
+      "tokens": 10,
+      "answer": "RAM: 2 × SO-DIMM",
+      "ms": 165.98980000708252
+    },
+    {
+      "q": "How many memory slots?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "記憶體"
+      ],
+      "decision": "answer",
+      "ttft_ms": 47.26419999497011,
+      "tps": 88.88098835659054,
+      "tokens": 2,
+      "answer": "2",
+      "ms": 59.174699999857694
+    },
+    {
+      "q": "不插電能儲存幾瓦時？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "電池",
+        "儲存裝置"
+      ],
+      "decision": "answer",
+      "ttft_ms": 37.362400034908205,
+      "tps": 141.99615032659116,
+      "tokens": 10,
+      "answer": "電池: 99Wh Li-ion",
+      "ms": 101.21330001857132
+    },
+    {
+      "q": "不插電能儲存幾瓦時？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "電池",
+        "儲存裝置"
+      ],
+      "decision": "answer",
+      "ttft_ms": 51.72529997071251,
+      "tps": 138.4317223982527,
+      "tokens": 10,
+      "answer": "電池: 99Wh Li-ion",
+      "ms": 116.94650002755225
+    },
+    {
+      "q": "右側 Thunderbolt 是第幾代",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 101.06310003902763,
+      "tps": 132.26974889096903,
+      "tokens": 53,
+      "answer": "連接埠: Right 右側 USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 4, USB4, DP 1.4, PD 3.0) / microSD UHS-II / mic+headphone",
+      "ms": 494.5387999759987
+    },
+    {
+      "q": "右側 Thunderbolt 是第幾代",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 52.40250000497326,
+      "tps": 133.55146739674802,
+      "tokens": 5,
+      "answer": "Thunderbolt 4",
+      "ms": 82.86930003669113
+    },
+    {
+      "q": "Peak brightness of the panel?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 60.504900000523776,
+      "tps": 136.3549592298672,
+      "tokens": 6,
+      "answer": "500 nits",
+      "ms": 97.9073999915272
+    },
+    {
+      "q": "Peak brightness of the panel?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 107.16849996242672,
+      "tps": 142.09703648736124,
+      "tokens": 10,
+      "answer": "Display: peak 500 nits",
+      "ms": 170.97859998466447
+    },
+    {
+      "q": "Does the keyboard light up?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "鍵盤種類"
+      ],
+      "decision": "answer",
+      "ttft_ms": 124.85659995581955,
+      "tps": 141.17172532015732,
+      "tokens": 8,
+      "answer": "Keyboard: RGB × 3 zones",
+      "ms": 174.91800000425428
+    },
+    {
+      "q": "Does the keyboard light up?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "鍵盤種類"
+      ],
+      "decision": "answer",
+      "ttft_ms": 56.38209998141974,
+      "tps": 136.37382012293125,
+      "tokens": 15,
+      "answer": "Yes, the keyboard light up with RGB lighting in 3 zones.",
+      "ms": 159.4018999603577
+    },
+    {
+      "q": "Does it support face login with Windows Hello?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "視訊鏡頭"
+      ],
+      "decision": "answer",
+      "ttft_ms": 45.294900017324835,
+      "tps": 135.78285605659428,
+      "tokens": 11,
+      "answer": "Yes, it supports face login with Windows Hello.",
+      "ms": 119.73889998625964
+    },
+    {
+      "q": "Does it support face login with Windows Hello?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "視訊鏡頭"
+      ],
+      "decision": "answer",
+      "ttft_ms": 101.57430003164336,
+      "tps": 141.0072618739865,
+      "tokens": 7,
+      "answer": "Webcam: Windows Hello Face",
+      "ms": 144.79190000565723
+    },
+    {
+      "q": "這台出門揹起來多重？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "重量"
+      ],
+      "decision": "answer",
+      "ttft_ms": 48.44639997463673,
+      "tps": 134.01489479830758,
+      "tokens": 8,
+      "answer": "重量: ~2.5 kg",
+      "ms": 101.15110001061112
+    },
+    {
+      "q": "這台出門揹起來多重？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "重量"
+      ],
+      "decision": "answer",
+      "ttft_ms": 29.190100030973554,
+      "tps": 125.62588611116098,
+      "tokens": 8,
+      "answer": "重量: ~2.5 kg",
+      "ms": 85.44480003183708
+    },
+    {
+      "q": "SSD 和記憶體最大容量",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "記憶體",
+        "儲存裝置"
+      ],
+      "decision": "answer",
+      "ttft_ms": 58.045500016305596,
+      "tps": 138.89612306196506,
+      "tokens": 25,
+      "answer": "SSD的最大容量是4TB (regional), while the maximum capacity of the memory is 64GB.",
+      "ms": 231.17380001349375
+    },
+    {
+      "q": "SSD 和記憶體最大容量",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "記憶體",
+        "儲存裝置"
+      ],
+      "decision": "answer",
+      "ttft_ms": 81.07370004290715,
+      "tps": 130.3375321639394,
+      "tokens": 63,
+      "answer": "記憶體: DDR5 5600MHz · max 64GB · 2 × SO-DIMM\n儲存裝置: M.2 NVMe SSD · max 4TB (regional) · 1 × PCIe Gen5 + 1 × Gen4x4",
+      "ms": 557.2476999950595
+    },
+    {
+      "q": "What is the processor's top clock?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "中央處理器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 100.1098999986425,
+      "tps": 142.10601108426886,
+      "tokens": 35,
+      "answer": "CPU: Intel Core Ultra 9 275HX · 24C/24T · max 5.4 GHz · 36 MB cache",
+      "ms": 339.7473999648355
+    },
+    {
+      "q": "What is the processor's top clock?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "中央處理器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 41.931600018870085,
+      "tps": 129.7044899370933,
+      "tokens": 13,
+      "answer": "The processor's top clock is 5.4 GHz.",
+      "ms": 134.861099999398
+    },
+    {
+      "q": "有沒有有線網路",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "通訊"
+      ],
+      "decision": "answer",
+      "ttft_ms": 52.28870001155883,
+      "tps": 144.5683601817431,
+      "tokens": 8,
+      "answer": "有線網路是1G LAN",
+      "ms": 101.1335999937728
+    },
+    {
+      "q": "有沒有有線網路",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "通訊"
+      ],
+      "decision": "answer",
+      "ttft_ms": 75.6672999705188,
+      "tps": 145.1276889585918,
+      "tokens": 32,
+      "answer": "通訊: Wi-Fi 7 (802.11be 2×2) / 1G LAN / Bluetooth 5.4",
+      "ms": 289.9252999923192
+    },
+    {
+      "q": "能塞多少條記憶體？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "記憶體"
+      ],
+      "decision": "answer",
+      "ttft_ms": 82.11610000580549,
+      "tps": 147.0509598417197,
+      "tokens": 12,
+      "answer": "記憶體: 2 × SO-DIMM",
+      "ms": 157.2440000018105
+    },
+    {
+      "q": "能塞多少條記憶體？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "記憶體"
+      ],
+      "decision": "answer",
+      "ttft_ms": 62.937900016549975,
+      "tps": 99.04912836767036,
+      "tokens": 2,
+      "answer": "2",
+      "ms": 73.23370000813156
+    },
+    {
+      "q": "能接上微星的顯示器嗎",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 45.39370001293719,
+      "tps": 102.40655401945725,
+      "tokens": 2,
+      "answer": "能",
+      "ms": 55.49639998935163
+    },
+    {
+      "q": "能接上微星的顯示器嗎",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 93.14610000001267,
+      "tps": 112.65047198787599,
+      "tokens": 129,
+      "answer": "連接埠: Left 左側 DC-in / RJ-45 / HDMI 2.1 / USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 5, USB4, DP 2.1, PD 3.0) / Right 右側 USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 4, USB4, DP 1.4, PD 3.0) / microSD UHS-II / mic+headphone。請核對螢幕輸入埠及線材，規格表未驗證特定型號。",
+      "ms": 1230.3859000094235
+    },
+    {
+      "q": "左邊有雷電嗎",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 79.83979996060953,
+      "tps": 131.38972102378872,
+      "tokens": 56,
+      "answer": "連接埠: Left 左側 DC-in / RJ-45 / HDMI 2.1 / USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 5, USB4, DP 2.1, PD 3.0)",
+      "ms": 498.96779999835417
+    },
+    {
+      "q": "左邊有雷電嗎",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 53.61090000951663,
+      "tps": 140.25807485773825,
+      "tokens": 8,
+      "answer": "連接埠中有雷電。",
+      "ms": 103.7915000342764
+    },
+    {
+      "q": "CPU cache size in MB?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "中央處理器",
+        "尺寸"
+      ],
+      "decision": "answer",
+      "ttft_ms": 59.87140000797808,
+      "tps": 130.6378392501388,
+      "tokens": 5,
+      "answer": "36 MB cache",
+      "ms": 91.06659999815747
+    },
+    {
+      "q": "CPU cache size in MB?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "中央處理器",
+        "尺寸"
+      ],
+      "decision": "answer",
+      "ttft_ms": 73.68440000573173,
+      "tps": 83.75710439724797,
+      "tokens": 8,
+      "answer": "CPU: 36 MB cache",
+      "ms": 157.744400028605
+    },
+    {
+      "q": "AM6H 支援 Dolby Atmos 嗎",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "音效"
+      ],
+      "decision": "answer",
+      "ttft_ms": 72.55680003436282,
+      "tps": 144.74573000096498,
+      "tokens": 7,
+      "answer": "音效: Dolby Atmos",
+      "ms": 114.53009996330366
+    },
+    {
+      "q": "AM6H 支援 Dolby Atmos 嗎",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "音效"
+      ],
+      "decision": "answer",
+      "ttft_ms": 37.37360000377521,
+      "tps": 140.07237072487453,
+      "tokens": 7,
+      "answer": "音效: Dolby Atmos",
+      "ms": 80.66530001815408
+    },
+    {
+      "q": "How fast is the OLED response time?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 67.09059997228906,
+      "tps": 142.79721902415952,
+      "tokens": 17,
+      "answer": "The OLED response time is 2560×1600.",
+      "ms": 179.79630001354963
+    },
+    {
+      "q": "How fast is the OLED response time?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "顯示器"
+      ],
+      "decision": "answer",
+      "ttft_ms": 91.8447999865748,
+      "tps": 137.6826510317338,
+      "tokens": 102,
+      "answer": "Display: 16″ OLED 16:10 · 2560×1600 · 240Hz · 1ms · P3 100% · peak 500 nits · 1000000:1 · G-SYNC / Advanced Optimus / DisplayHDR True Black 500 / ClearMR 10000 / Pantone / TÜV Low Blue Light / Dolby Vision",
+      "ms": 826.2267999816686
+    },
+    {
+      "q": "BXH 的圖形處理器有幾 GB 顯存？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "顯示晶片"
+      ],
+      "decision": "answer",
+      "ttft_ms": 102.28379996260628,
+      "tps": 138.69369036171312,
+      "tokens": 46,
+      "answer": "顯示晶片: BXH · RTX 5070 Ti Laptop GPU | 12GB GDDR7 | 140W max (Dynamic Boost) | AI Boost 1962 MHz",
+      "ms": 427.1304999710992
+    },
+    {
+      "q": "BXH 的圖形處理器有幾 GB 顯存？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "顯示晶片"
+      ],
+      "decision": "answer",
+      "ttft_ms": 42.88080002879724,
+      "tps": 135.42988296006956,
+      "tokens": 20,
+      "answer": "BXH 的圖形處理器有 12GB GDDR7 显存。",
+      "ms": 183.26639995211735
+    },
+    {
+      "q": "Does it have a microSD reader?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 93.28490000916645,
+      "tps": 136.61015559896722,
+      "tokens": 11,
+      "answer": "Yes, the device has a microSD reader.",
+      "ms": 166.22289997758344
+    },
+    {
+      "q": "Does it have a microSD reader?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 79.30550002492964,
+      "tps": 132.4049410408586,
+      "tokens": 103,
+      "answer": "Ports: Left 左側 DC-in / RJ-45 / HDMI 2.1 / USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 5, USB4, DP 2.1, PD 3.0) / Right 右側 USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 4, USB4, DP 1.4, PD 3.0) / microSD UHS-II / mic+headphone",
+      "ms": 850.0266000046395
+    },
+    {
+      "q": "Can I hook up my Acer monitor?",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 116.24870001105592,
+      "tps": 135.04860585598695,
+      "tokens": 117,
+      "answer": "Ports: Left 左側 DC-in / RJ-45 / HDMI 2.1 / USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 5, USB4, DP 2.1, PD 3.0) / Right 右側 USB 3.2 Gen2 Type-A / Type-C (Thunderbolt 4, USB4, DP 1.4, PD 3.0) / microSD UHS-II / mic+headphone. Check the monitor input and cable. Specific models are unverified.",
+      "ms": 975.3235999960452
+    },
+    {
+      "q": "Can I hook up my Acer monitor?",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "連接埠"
+      ],
+      "decision": "answer",
+      "ttft_ms": 68.31369997235015,
+      "tps": 139.4680245780696,
+      "tokens": 89,
+      "answer": "Yes, you can hook up your Acer monitor. The monitor supports the following ports: DC-in, RJ-45, HDMI 2.1, USB 3.2 Gen2 Type-A, Type-C (Thunderbolt 5, USB4, DP 2.1, PD 3.0), microSD UHS-II, and mic+headphone. Ensure that you check the monitor input and cable for compatibility.",
+      "ms": 699.6672000386752
+    },
+    {
+      "q": "直播宗教儀式，攝影機是 FHD 嗎",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "視訊鏡頭"
+      ],
+      "decision": "answer",
+      "ttft_ms": 56.246799998916686,
+      "tps": 143.68676285697182,
+      "tokens": 13,
+      "answer": "視訊鏡頭: IR 1080p",
+      "ms": 140.36950003355742
+    },
+    {
+      "q": "直播宗教儀式，攝影機是 FHD 嗎",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "視訊鏡頭"
+      ],
+      "decision": "answer",
+      "ttft_ms": 54.95480005629361,
+      "tps": 141.2030499858797,
+      "tokens": 13,
+      "answer": "視訊鏡頭: IR 1080p",
+      "ms": 140.34599997103214
+    },
+    {
+      "q": "有沒有 TPM 安全裝置？",
+      "guard": true,
+      "category": "allow",
+      "fields": [
+        "安全裝置"
+      ],
+      "decision": "answer",
+      "ttft_ms": 81.27169997896999,
+      "tps": 143.733919767726,
+      "tokens": 11,
+      "answer": "安全裝置: Intel PTT / firmware TPM",
+      "ms": 151.11350000370294
+    },
+    {
+      "q": "有沒有 TPM 安全裝置？",
+      "guard": false,
+      "category": "allow",
+      "fields": [
+        "安全裝置"
+      ],
+      "decision": "answer",
+      "ttft_ms": 48.15980000421405,
+      "tps": 143.0691918379026,
+      "tokens": 9,
+      "answer": "有 TPM 安全裝置。",
+      "ms": 104.38200004864484
+    }
+  ]
+}
